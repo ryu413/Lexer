@@ -9,8 +9,7 @@
 
 #include "token_kind.hpp"
 #include "token_kind_base.hpp"
-#include "token_traits.hpp"
-#include "category_id.hpp"
+#include "token_kind_traits.hpp"
 
 namespace lexer {
 

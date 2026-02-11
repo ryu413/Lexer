@@ -9,8 +9,7 @@
 #include <memory>
 #include <string>
 
-#include "category_id.hpp"
-#include "token_traits.hpp"
+#include "token_kind_traits.hpp"
 
 namespace lexer {
 

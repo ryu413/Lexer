@@ -5,9 +5,7 @@
 #pragma once
 
 #include <string>
-#include "category_id.hpp"
-#include "token_traits.hpp"
-#include "extensional_tag.hpp"
+#include "token_kind_traits.hpp"
 
 namespace lexer {
 
@@ -22,8 +20,8 @@ namespace lexer {
  */
 template<
     class CategoryTag,
-    class AssociativityTag = NoAssociativeTag,
-    class ExtensionalTag   = NoExtensionalTag
+    class AssociativityTag = associativity::NoAssociativeTag,
+    class ExtensionalTag   = extensional::NoExtensionalTag
 >
 class TokenKind {
 public:
