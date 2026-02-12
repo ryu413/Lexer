@@ -2,8 +2,8 @@
 ///@brief TokenKindの型特性 「型で表現する性質」
 #pragma once
 
-#include <concepts>
 #include <type_traits>
+#include <concepts>
 
 namespace lexer {
 
@@ -191,6 +191,14 @@ struct TokenKindTraits {
 };
 
 // OperatorKind concept (TokenKind に対して)
+template<class T>
+struct TagOf { using Type = void; };
+
+template<class C, class A, class E>
+struct TagOf<TokenKind<C,A,E>> {
+    using Type = C;
+};
+
 template<class T>
 constexpr bool IsOperatorKind_v =
     category::IsOperatorTag<typename TagOf<T>::Type>::value;

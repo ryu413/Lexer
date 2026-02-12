@@ -1,5 +1,5 @@
-#include "key_list.hpp"
-#include "symbol_storage.hpp"
+#include "lexer/key_list.hpp"
+#include "lexer/symbol_storage.hpp"
 #include <algorithm>
 #include <ranges>
 

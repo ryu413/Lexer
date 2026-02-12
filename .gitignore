@@ -9,11 +9,13 @@ CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
 Makefile
+.cache/
+CMakeLists.txt
 
 # Visual Studio / VSCode
 .vscode/
 *.code-workspace
-
+.compile_commands.json
 # Mac / Windows のゴミファイル
 .DS_Store
 Thumbs.db

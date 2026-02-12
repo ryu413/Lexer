@@ -5,7 +5,6 @@
 #include <optional>
 #include <span>
 
-
 namespace lexer {
 
 template<class T, class Kind>
